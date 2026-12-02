@@ -1,0 +1,18 @@
+{
+    "locations": ["abc", "def", "ghi", "jkl", "mnop", "qrst"],
+
+    "roads": [
+        {"from": "abc", "to": "def", "distance": 4},
+        {"from": "abc", "to": "ghi", "distance": 2},
+        {"from": "abc", "to": "jkl", "distance": 7},
+
+        {"from": "def", "to": "ghi", "distance": 1},
+        {"from": "def", "to": "jkl", "distance": 5},
+
+        {"from": "ghi", "to": "jkl", "distance": 3},
+        {"from": "mnop", "to": "qrst", "distance": 8},
+
+        {"from": "mnop", "to": "jkl", "distance": 4},
+        {"from": "qrst", "to": "jkl", "distance": 2}
+    ]
+}

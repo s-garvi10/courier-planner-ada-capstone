@@ -10,7 +10,7 @@
     {
         "id": "P102",
         "destination": "def",
-        "weight": 3,
+        "weight": 7,
         "priority": 1,
         "deadline": 7,
         "value": 180
